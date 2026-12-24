@@ -52,3 +52,4 @@ Besides, the part about AI hit home too: it's great for speeding up drafts, but 
 It's easy to focus only on getting the code to work for a CS student. However, this talk was a good reminder that real systems also need to be practical, secure, and sustainable after launch.
 
 **Here's our group poster summarizing the webinar,take a look for a quick visual overview of the key takeaways :)**
+[Group3_Assignment2_Poster(PDF)](Group 3-Webinar Poster.pdf)
