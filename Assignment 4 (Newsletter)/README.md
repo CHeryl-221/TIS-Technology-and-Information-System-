@@ -57,5 +57,9 @@ One line from this webinar really stuck with me:
 
 As a first-year Computer Networks & Security student, it is easy to assume that internships and job applications are problems for senior year. Seeing the 2026–2030 timeline laid out side by side with Malaysia's digital targets made the transition feel much more immediate.
 
+
+
 **Be sure to check out our webinar-inspired newsletter—a collaborative group effort we’re excited to share!**
+
+
 [Group3_ASGN4 Newsletter (PDF)](Group3_ASGN4%20Newsletter.pdf)
