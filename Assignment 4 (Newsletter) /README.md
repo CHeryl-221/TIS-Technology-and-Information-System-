@@ -37,7 +37,7 @@
 * **2026–2030 Roadmap:** **Year 1** (set up profiles, build one small project) → **Year 2** (two real projects + hackathon) → **Year 3** (internship + open-source PR) → **Year 4** (apply for tailored roles or launch an MVP).
 * **Startup Reality:** Thin funding isn't the only hurdle—weak commercialization is deeper. Validate paying demand early via side projects, hackathons, or incubators before tapping local support (Cradle, MRANTI, MTDC, MDEC, MYStartup).
 
-
+![Webinar on Webex.](Webinar on Webex.png)
   
 ## Personal Reflection
 
