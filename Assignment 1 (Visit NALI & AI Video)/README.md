@@ -5,7 +5,7 @@
 * **Theme:** *Human-AI Synergy in Pedagogy*
 * **Date:** October 28–29, 2026
 * **Venue:** Dewan Sultan Iskandar (DSI),
-*            Universiti Teknologi Malaysia (UTM), Johor Bahru
+             Universiti Teknologi Malaysia (UTM), Johor Bahru
 * **Organizer:** UTM Center for Advancement in Digital and Flexible Learning (UTM CDex)
 * **Official Website:** [https://utmcdex.utm.my/nali2026/](https://utmcdex.utm.my/nali2026/)
 
@@ -20,7 +20,7 @@ NALI 2026 brings together educators, researchers, and innovators to explore how 
 *  ULIL MUNJIAT BINTI HARUN (A26CS0402) 
 
 ## Featured Innovation: SmartLewis
-* **/Interviewee:** Ms. Nurulfarhana binti Khamis (*Chemistry Lecturer from Kolej Matrikulasi Kejuruteraan Johor*)
+* **Interviewee:** Ms. Nurulfarhana binti Khamis (*Chemistry Lecturer from Kolej Matrikulasi Kejuruteraan Johor*)
 * **Project Focus:** An AI-powered, web-based digital canvas designed to help students learn and draw chemistry Lewis structures accurately on any device.
 
 ### The Challenge
