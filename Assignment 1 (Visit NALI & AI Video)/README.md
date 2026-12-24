@@ -19,7 +19,8 @@ NALI 2026 brings together educators, researchers, and innovators to explore how 
 *  CHERYL GOH SEK QING  (A26CS5042) [me :))]
 *  TAN XIN ROU (A26CS5056)
 *  TEE ZHE MING  (A26CS0504)
-*  ULIL MUNJIAT BINTI HARUN (A26CS0402) 
+*  ULIL MUNJIAT BINTI HARUN (A26CS0402)
+  ![Group Member](GroupMembers.jpeg)
 
 ## The Interview Session
 
