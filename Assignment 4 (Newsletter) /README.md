@@ -1,5 +1,10 @@
 # Future Career for CS/IT Graduates — Webinar Newsletter
 
+## Intoduction
+**Date:** 9 December 2026
+**Platform:** Webex
+**Speaker:** Ts. Nor Faiz Bin Muhammad Noor
+**Discussing how AI, shifting employer expectations, and Malaysia's 2030 digital goals are reshaping career paths for CS/IT graduates.**
 
 ## Speaker Profile
 * **Name:** Ts. Nor Faiz Bin Muhammad Noor
