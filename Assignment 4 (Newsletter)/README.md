@@ -1,9 +1,17 @@
 # Future Career for CS/IT Graduates — Webinar Newsletter
 
-## Intoduction
+
+![Talk Poster](Talk_Poster.jpeg)
+## Introduction
 **Date:** 9 December 2026
+
+
 **Platform:** Webex
+
+
 **Speaker:** Ts. Nor Faiz Bin Muhammad Noor
+
+
 **Discussing how AI, shifting employer expectations, and Malaysia's 2030 digital goals are reshaping career paths for CS/IT graduates.**
 
 ## Speaker Profile
@@ -38,7 +46,9 @@
 * **Startup Reality:** Thin funding isn't the only hurdle—weak commercialization is deeper. Validate paying demand early via side projects, hackathons, or incubators before tapping local support (Cradle, MRANTI, MTDC, MDEC, MYStartup).
 
 
+![Webinar on Webex](Webinar%20on%20Webex.png)
 
+*Screenshot of the webinar*
 ## Personal Reflection
 
 One line from this webinar really stuck with me:
@@ -46,3 +56,6 @@ One line from this webinar really stuck with me:
 *"Employers in 2029–2030 will judge what you start building now."*
 
 As a first-year Computer Networks & Security student, it is easy to assume that internships and job applications are problems for senior year. Seeing the 2026–2030 timeline laid out side by side with Malaysia's digital targets made the transition feel much more immediate.
+
+**Be sure to check out our webinar-inspired newsletter—a collaborative group effort we’re excited to share!**
+[Group3_ASGN4 Newsletter (PDF)](Group3_ASGN4%20Newsletter.pdf)
