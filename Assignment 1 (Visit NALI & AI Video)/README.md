@@ -1,11 +1,13 @@
 # NALI 2026 — SmartLewis Interview & TIS Assignment
 
 ## Event Overview
-* **Event:** New Academia Learning Innovation (NALI) 2026
-* **Theme:** *Human-AI Synergy in Pedagogy*
-* **Date:** October 28–29, 2026
-* **Venue:** Dewan Sultan Iskandar (DSI),
-             Universiti Teknologi Malaysia (UTM), Johor Bahru
+![NALI Event](NALI%20Event.jpeg)
+| :--- | :--- |
+|* **Event:**| New Academia Learning Innovation (NALI) 2026|
+|* **Theme:**| *Human-AI Synergy in Pedagogy*|
+|* **Date:**| October 28–29, 2026|
+|* **Venue:**| Dewan Sultan Iskandar (DSI),
+             Universiti Teknologi Malaysia (UTM), Johor Bahru|
 * **Organizer:** UTM Center for Advancement in Digital and Flexible Learning (UTM CDex)
 * **Official Website:** [https://utmcdex.utm.my/nali2026/](https://utmcdex.utm.my/nali2026/)
 
@@ -19,9 +21,14 @@ NALI 2026 brings together educators, researchers, and innovators to explore how 
 *  TEE ZHE MING  (A26CS0504)
 *  ULIL MUNJIAT BINTI HARUN (A26CS0402) 
 
+## The Interview Session
+
 ## Featured Innovation: SmartLewis
+![SmartLewis NALI Poster](NALI%20Poster.jpeg)
+
 * **Interviewee:** Ms. Nurulfarhana binti Khamis (*Chemistry Lecturer from Kolej Matrikulasi Kejuruteraan Johor*)
 * **Project Focus:** An AI-powered, web-based digital canvas designed to help students learn and draw chemistry Lewis structures accurately on any device.
+![Interview at NALI 2026](InterviewPic.jpeg)
 
 ### The Challenge
 Classroom observations of **23 engineering students** showed that **50%–80%** repeatedly make errors in:
@@ -61,6 +68,9 @@ In conventional classroom settings, lecturers cannot provide immediate, one-on-o
 I documented this by translating the findings into a AI-generated presentation video covering the workflow, pilot results, and next steps. 
 What stayed with me most is how valuable AI becomes when it slows students down just enough to justify their reasoning instead of acting as an answer vending machine. 
 As an aspiring computing student, the takeaway is equally clear: strong AI systems depend just as much on pedagogical design, usability testing, factual reliability, and data privacy as they do on model capability.
+
+![AI Avatar Presenter](AI_Avatar.jpeg)
+![Behind the Video](Behind%20the%20video.jpeg)
 
 ## Do watch the video from our group of this NALI 2026 :)
 [ Watch Video ](https://drive.google.com/drive/folders/1hSwo8MFXDi4AvDn8kgx8E1ItHryj_E1L)
