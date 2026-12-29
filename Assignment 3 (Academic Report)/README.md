@@ -5,11 +5,31 @@
 * **Platform:** Webex
 * **Speaker:** Mr. Eric Low (Director & Founder, AeroGreen Asia Sdn. Bhd.)
 * **Guest Sharers (Interns):** Mohamed Ali Abouelela, Ma Li Wei, and Bing Yan
+* **Understanding IoT & How It Works**
+
+
+The **Internet of Things (IoT)** is a network of physical objects that collect and exchange data through connected systems to **monitor remotely**, **make informed decisions**, and **automate actions**.
 
 ---
 
-## 1. Understanding IoT & How It Works
-The **Internet of Things (IoT)** is a network of physical objects that collect and exchange data through connected systems to **monitor remotely**, **make informed decisions**, and **automate actions**.
+## Speaker Profile
+* **Speaker:** Mr. Eric Low
+*
+* — Director & Founder of AeroGreen Asia Sdn. Bhd., focusing on software and information systems, AI/IoT integration, and urban precision farming
+* **Intern Sharers:**
+  * Mohamed Ali Abouelela (UTM, Network & Security)
+  *
+  * — decoupled backend/database, dashboard UX, testing, and API security
+  * Ma Li Wei (UTM, Network & Security)
+  *
+  * — translating AeroPod data into KSSR/KSSM school STEM activities
+  * Bing Yan (Southern University College)
+  *
+  *   — native SwiftUI iOS app, localisation, and real-device/network testing
+
+
+## Highlights of the Webinar
+
 
 ### The 5 Core Components
 | Stage | Component | Role | AeroPod Example |
@@ -30,7 +50,7 @@ The **Internet of Things (IoT)** is a network of physical objects that collect a
 
 ---
 
-## 2. IoT Across Everyday Life & Industries
+## IoT Across Everyday Life & Industries
 * **Everyday Life:** Smart homes (remote lighting/AC control), wearables (heart rate/activity tracking), and connected appliances (status/maintenance alerts).
 * **Manufacturing:** Machine condition sensors (heat, noise, vibration) to reduce unplanned downtime.
 * **Healthcare:** Remote patient monitoring and alerts for timely medical intervention.
@@ -40,7 +60,7 @@ The **Internet of Things (IoT)** is a network of physical objects that collect a
 
 ---
 
-## 3. Real-World Case Study: AeroPod (AeroGreen Asia Sdn. Bhd.)
+## Real-World Case Study: AeroPod (AeroGreen Asia Sdn. Bhd.)
 ### The Urban Problems
 * **Food Security:** Supply disruptions and rising vegetable prices during floods/rainy seasons.
 * **Urbanisation & Limited Space:** Dense city living (KL, JB, Singapore) leaves little land for traditional farming.
@@ -54,7 +74,7 @@ AeroPod combines **hydroponics** (recirculating water with nutrients—using ~90
 
 ---
 
-## 4. Intern Insights & Engineering Realities
+##  Intern Insights & Engineering Realities
 * **Mohamed Ali Abouelela (UTM, Network & Security):** Built a decoupled backend/database polling AeroPod data every 2 minutes so restaurant displays stay up even if the main server goes down (flagging stale data after 15 minutes). Separated technical staff views from diner-friendly visual scenes, wrote automated backend/frontend tests, validated impossible sensor readings (e.g., pH 15), and stressed keeping secrets in `.env` files rather than hardcoding API keys.
 * **Ma Li Wei (UTM, Network & Security):** Bridged sensor data and plant observations into step-by-step STEM activities aligned with Malaysian KSSR and KSSM school curricula.
 * **Bing Yan (Southern University College):** Built a native **SwiftUI iOS app** (supporting English, Bahasa Malaysia, and Traditional/Simplified Chinese) over the existing REST API, tackling real-world campus/hotel captive-portal Wi-Fi sign-ins and testing on physical iPhones.
