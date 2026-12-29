@@ -13,19 +13,13 @@ The **Internet of Things (IoT)** is a network of physical objects that collect a
 ---
 
 ## Speaker Profile
-* **Speaker:** Mr. Eric Low
-*
-* — Director & Founder of AeroGreen Asia Sdn. Bhd., focusing on software and information systems, AI/IoT integration, and urban precision farming
+* **Speaker:** Mr. Eric Low: Director & Founder of AeroGreen Asia Sdn. Bhd., focusing on software and information systems, AI/IoT integration, and urban precision farming
+
+  
 * **Intern Sharers:**
-  * Mohamed Ali Abouelela (UTM, Network & Security)
-  *
-  * — decoupled backend/database, dashboard UX, testing, and API security
-  * Ma Li Wei (UTM, Network & Security)
-  *
-  * — translating AeroPod data into KSSR/KSSM school STEM activities
-  * Bing Yan (Southern University College)
-  *
-  *   — native SwiftUI iOS app, localisation, and real-device/network testing
+* Mohamed Ali Abouelela (UTM, Network & Security): decoupled backend/database, dashboard UX, testing, and API security
+* Ma Li Wei (UTM, Network & Security): translating AeroPod data into KSSR/KSSM school STEM activities
+* Bing Yan (Southern University College): native SwiftUI iOS app, localisation, and real-device/network testing
 
 
 ## Highlights of the Webinar
