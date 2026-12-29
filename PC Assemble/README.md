@@ -38,7 +38,8 @@ The assembly process generally follows the **reverse order of dismantling**. Key
 
 ![Working In Progress](PC%20Assemble%20Progress.jpeg)
 
-*Working In Progress...*
+*Working In Progress*
+
 ---
 
 
