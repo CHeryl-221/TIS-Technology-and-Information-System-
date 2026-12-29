@@ -1,5 +1,8 @@
 # Industrial Talk 3.0 — IoT in Action: Connecting Technology to Real-World Solutions
 
+![Talk Poster](Talk%20Poster.png)
+
+
 ## Event Details
 * **Date:** 16 December 2026 (Wednesday)
 * **Platform:** Webex
@@ -23,6 +26,8 @@ The **Internet of Things (IoT)** is a network of physical objects that collect a
 
 
 ## Highlights of the Webinar
+![Screenshot of Webinar](Screenshot%20of%20Webinar.png)
+
 
 
 ### The 5 Core Components
@@ -89,3 +94,8 @@ Attending this webinar shifted how I view the subjects I am currently studying i
 In class, things like `if-else` loops, databases, APIs, and hardware pins often feel like isolated exercises with fixed answers. 
 Seeing AeroPod in action—and hearing from senior UTM interns—showed me that real-world engineering is about connecting all of those pieces around messy constraints: unreliable Wi-Fi, drifting sensors, security risks, and non-technical users. 
 More than anything, it reminded me that good technology starts with a real problem, and that while AI can speed up how we build, we still have to understand our architecture and security well enough to keep it reliable.
+
+*Here is the group report for this webinar. Do have a look!*
+
+
+[Open the PDF](A3 _Group3.pdf)
