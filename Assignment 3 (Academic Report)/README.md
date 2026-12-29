@@ -98,4 +98,4 @@ More than anything, it reminded me that good technology starts with a real probl
 *Here is the group report for this webinar. Do have a look!*
 
 
-[Open the PDF](A3 _Group3.pdf)
+[Open the PDF](A3%20_Group3.pdf)
