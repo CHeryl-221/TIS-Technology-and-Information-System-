@@ -41,6 +41,8 @@ The assembly process generally follows the **reverse order of dismantling**. Key
 
 ## Personal Reflection
 **Theory tells you how a system works, but practical skill shows you how to make it work.**
+
+
 Stepping away from theory and software to physically take apart a machine gave me a much clearer appreciation for how hardware components work together to power the systems we program on. 
 Seeing the physical layout of the PSU, memory, storage, and cooling made abstract concepts feel concrete.
 
